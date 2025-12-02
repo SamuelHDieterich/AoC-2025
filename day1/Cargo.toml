@@ -1,0 +1,4 @@
+[package]
+name = "day1"
+
+[dependencies]

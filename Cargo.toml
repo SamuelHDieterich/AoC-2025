@@ -1,0 +1,18 @@
+[workspace]
+members = ["day*"]
+resolver = "3"
+
+[workspace.package]
+description = "Advent of Code 2025 solutions in Rust"
+homepage = "https://github.com/SamuelHDieterich/AoC-2025"
+repository = "https://github.com/SamuelHDieterich/AoC-2025"
+edition = "2024"
+authors = ["Samuel H. Dieterich"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[profile.dev]
+opt-level = 2
